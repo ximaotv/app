@@ -4,7 +4,7 @@
   "apps": [
     {"name":"YouTubeTV cho Nội Địa","version":"1.0.8","versionCode":108,"description":"YouTube dành cho Xiaomi TV nội địa","category":"YouTube","packageName":"com.google.android.youtube.tv","icon":"icons/app-ytb.png","apk":"ytb.apk","downloadKey":"ytb-apk"},
     {"name":"Tizen Tube","version":"1.0.8","versionCode":108,"description":"Ứng dụng xem YouTube dành cho Google TV","category":"YouTube","packageName":"io.gh.reisxd.tizentube.cobalt","icon":"icons/app-googletv-ytb.png","apk":"ytb2.apk","downloadKey":"ytb2-apk"},
-    {"name":"VXM Karaoke","version":"1.2.1","versionCode":107,"description":"Ứng dụng hát Karaoke miễn phí","category":"YouTube","packageName":"com.vxm.karaoke","icon":"icons/app-karaoke.png","apk":"karaoke.apk","downloadKey":"karaoke-apk"},
+    {"name":"VXM Karaoke","version":"1.2.2","versionCode":108,"description":"Ứng dụng hát Karaoke miễn phí","category":"YouTube","packageName":"com.vxm.karaoke","icon":"icons/app-karaoke.png","apk":"karaoke.apk","downloadKey":"karaoke-apk"},
 	{"name":"YouTube Fix RAM Yếu ","version":"1.0.8","versionCode":108,"description":"YouTube dành cho máy RAM 1GB","category":"YouTube","packageName":"com.google.android.youtube.tv","icon":"icons/app-googletv-ytb.png","apk":"tizen.apk","downloadKey":"tizen-apk"},
 	{"name":"SmartTube","version":"32.47","versionCode":2437,"description":"Ứng dụng xem YouTube tối ưu cho Android TV","category":"YouTube","packageName":"org.smarttube.stable","icon":"icons/app-smarttube.png","apk":"https://media.githubusercontent.com/media/ximaotv/khoapp/main/smarttube.apk","downloadKey":"smarttube-apk"},
     {"name":"TikTok Lite","version":"","versionCode":390903,"description":"TikTok dành cho Android TV","category":"YouTube","packageName":"com.zhiliaoapp.musically.go","icon":"icons/app-tiktok-lite.png","apk":"tiktok.apk","downloadKey":"tiktok-apk"},
@@ -31,7 +31,6 @@
     {"name":"Netflix","version":"8.121.2 build 22 50727","versionCode":50727,"description":"Netflix bản yêu cầu sử dụng chuột","category":"Xem Phim","packageName":"com.netflix.mediaclient","icon":"icons/app-netflix.png","apk":"netflix.apk","downloadKey":"netflix-apk"},
     {"name":"HBO Max","version":"7.3.0.69","versionCode":1827030069,"description":"Ứng dụng xem phim HBO Max","category":"Xem Phim","packageName":"com.wbd.hbomax","icon":"icons/app-hbomax.png","apk":"https://media.githubusercontent.com/media/ximaotv/khoapp/main/hbomax.apk","downloadKey":"hbomax-apk"},
 
-    {"name":"VietMITV","version":"22","versionCode":78,"description":"Ứng dụng giọng nói đa năng cho TV","category":"Truyền Hình","packageName":"com.vxm.voiceassist.googletv","icon":"icons/app-vietmitv.png","apk":"vietmitv.apk","downloadKey":"vietmitv-apk"},
     {"name":"MapVoice","version":"2.end","versionCode":8,"description":"Công cụ hỗ trợ điều khiển giọng nói","category":"Trợ Lý Giọng Nói","packageName":"com.linor.vn.mapVoice","icon":"icons/app-mapvoice.png","apk":"mapvoice.apk","downloadKey":"mapvoice-apk"},
     {"name":"Super Voice","version":"2.end","versionCode":10,"description":"Công cụ hỗ trợ điều khiển giọng nói","category":"Trợ Lý Giọng Nói","packageName":"com.linor.vn.supperVoice","icon":"icons/app-supervoice.png","apk":"supervoice.apk","downloadKey":"supervoice-apk"},
     {"name":"Giọng nói Kiki","version":"24.01.01","versionCode":24010101,"description":"Trợ lý giọng nói Kiki dành cho TV","category":"Trợ Lý Giọng Nói","packageName":"ai.zalo.kiki.tv","icon":"icons/app-kiki.png","apk":"kiki.apk","downloadKey":"kiki-apk"},
@@ -54,4 +53,3 @@
     {"name":"Trình duyệt Cốc Cốc TV","version":"","versionCode":767219900,"description":"Trình duyệt Cốc Cốc dành cho TV","category":"Ứng Dụng Khác","packageName":"com.coccoc.trinhduyet_tv","icon":"icons/app-coccoc.png","apk":"https://media.githubusercontent.com/media/ximaotv/khoapp/main/coccoc.apk","downloadKey":"coccoc-apk"}
   ]
 }
-
