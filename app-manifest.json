@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "store": {"name":"Việt Xiaomi Store","supportPhone":"0343.22.08.93","baseUrl":"https://ximaotv.github.io/app/"},
   "apps": [
-    {"name":"VXM Karaoke","version":"2.0.1","versionCode":201,"description":"Ứng dụng hát Karaoke miễn phí","category":"YouTube","packageName":"com.vxm.karaoke","icon":"icons/app-karaoke.png","apk":"karaoke.apk","downloadKey":"karaoke-apk"},
+    {"name":"VXM Karaoke","version":"2.0.1","versionCode":202,"description":"Ứng dụng hát Karaoke miễn phí","category":"YouTube","packageName":"com.vxm.karaoke","icon":"icons/app-karaoke.png","apk":"karaoke.apk","downloadKey":"karaoke-apk"},
 	{"name":"YouTubeTV cho Nội Địa","version":"1.0.8","versionCode":108,"description":"YouTube dành cho Xiaomi TV nội địa","category":"YouTube","packageName":"com.google.android.youtube.tv","icon":"icons/app-ytb.png","apk":"ytb.apk","downloadKey":"ytb-apk"},
     {"name":"Tizen Tube","version":"1.0.8","versionCode":108,"description":"Ứng dụng xem YouTube dành cho Google TV","category":"YouTube","packageName":"io.gh.reisxd.tizentube.cobalt","icon":"icons/app-googletv-ytb.png","apk":"ytb2.apk","downloadKey":"ytb2-apk"},
     {"name":"YouTube Fix RAM Yếu ","version":"1.0.8","versionCode":108,"description":"YouTube dành cho máy RAM 1GB","category":"YouTube","packageName":"com.google.android.youtube.tv","icon":"icons/app-googletv-ytb.png","apk":"tizen.apk","downloadKey":"tizen-apk"},
